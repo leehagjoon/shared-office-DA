@@ -1,0 +1,828 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 2000,
+    "height": 2000,
+    "scrollTop": -152.4444,
+    "scrollLeft": -445,
+    "zoomLevel": 0.79,
+    "show": 431,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "m_dmEyAVLgH_1UoMhbqUH",
+      "jBb7HvKj3QXghtTOBcngv",
+      "3gkVatGEbjwK87oG-5aRM",
+      "brKSrkYYasdCYG6LSKOk7",
+      "-2VJfdAMn4mEzqeOqdVRk"
+    ],
+    "relationshipIds": [
+      "m8NejUz26H3alWP1n2ZLV",
+      "FxDpQoOlDXqnhOdXP8g-E",
+      "3CH81eX4IPW_qD60ABJb2",
+      "h0bnolqAcU_nTuN-8KD65",
+      "ijn1qS3PtsRKH8QC5N4Es"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "X0Vknb2_sGDlL3dKxW_Po": {
+        "id": "X0Vknb2_sGDlL3dKxW_Po",
+        "name": "",
+        "comment": "",
+        "columnIds": [],
+        "seqColumnIds": [],
+        "ui": {
+          "x": 722.9988,
+          "y": 795.6659,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1784511211101,
+          "createAt": 1784511199934
+        }
+      },
+      "m_dmEyAVLgH_1UoMhbqUH": {
+        "id": "m_dmEyAVLgH_1UoMhbqUH",
+        "name": "trial_register",
+        "comment": "3일체험 신청",
+        "columnIds": [
+          "VQ5yiq0l6baeGjB7PtFtY",
+          "Murml0ntVt7L7w_Ak9phQ"
+        ],
+        "seqColumnIds": [
+          "VQ5yiq0l6baeGjB7PtFtY",
+          "Murml0ntVt7L7w_Ak9phQ"
+        ],
+        "ui": {
+          "x": 913.6796,
+          "y": 827.6659,
+          "zIndex": 2,
+          "widthName": 67,
+          "widthComment": 72,
+          "color": "#2171F3"
+        },
+        "meta": {
+          "updateAt": 1784511962395,
+          "createAt": 1784511212316
+        }
+      },
+      "jBb7HvKj3QXghtTOBcngv": {
+        "id": "jBb7HvKj3QXghtTOBcngv",
+        "name": "trial_visit_info",
+        "comment": "3일체험 신청자 일자별 방문기록",
+        "columnIds": [
+          "8K6kulp7qSEQiqzzA1eIQ",
+          "UaeKQBUFchFtw05uzGw2K",
+          "vX_SGtxDC2-E2rAzBkKXV",
+          "GaL4DLAjbXjFXvmeuaN4u",
+          "o-EQqVFvia5PmyVA90oS7",
+          "Kcuvt_Rzg5z5uRcBaxSAn"
+        ],
+        "seqColumnIds": [
+          "8K6kulp7qSEQiqzzA1eIQ",
+          "_Th1cN_cR5Fsp-gJFhCXD",
+          "UaeKQBUFchFtw05uzGw2K",
+          "qMpo9yPzIfkiqnknwVIvy",
+          "vX_SGtxDC2-E2rAzBkKXV",
+          "p0LIwXyVZMQd-CUB8Js0y",
+          "GaL4DLAjbXjFXvmeuaN4u",
+          "o-EQqVFvia5PmyVA90oS7",
+          "Kcuvt_Rzg5z5uRcBaxSAn"
+        ],
+        "ui": {
+          "x": 359.3423,
+          "y": 454.6291,
+          "zIndex": 41,
+          "widthName": 73,
+          "widthComment": 174,
+          "color": "#FF5722"
+        },
+        "meta": {
+          "updateAt": 1784512157701,
+          "createAt": 1784511337401
+        }
+      },
+      "3gkVatGEbjwK87oG-5aRM": {
+        "id": "3gkVatGEbjwK87oG-5aRM",
+        "name": "trial_access_log",
+        "comment": "3일체험 신청자 출입기록",
+        "columnIds": [
+          "zG5W4GZn0vf25pI4Cymok",
+          "zmx2vfbvibMO0n-mAQqKh",
+          "O8yfBGdnN0Wyndl9EcIAB",
+          "Wb1V-XwxySNoS-hsCbN0w"
+        ],
+        "seqColumnIds": [
+          "T-xUk_NaCnyQliufMKPqY",
+          "J0afk8k9oQ1JmdmIjlb_K",
+          "zG5W4GZn0vf25pI4Cymok",
+          "zmx2vfbvibMO0n-mAQqKh",
+          "O8yfBGdnN0Wyndl9EcIAB",
+          "Wb1V-XwxySNoS-hsCbN0w"
+        ],
+        "ui": {
+          "x": 877.0626,
+          "y": 1032.368,
+          "zIndex": 45,
+          "widthName": 83,
+          "widthComment": 135,
+          "color": "#F44336"
+        },
+        "meta": {
+          "updateAt": 1784512153865,
+          "createAt": 1784511361745
+        }
+      },
+      "brKSrkYYasdCYG6LSKOk7": {
+        "id": "brKSrkYYasdCYG6LSKOk7",
+        "name": "trial_payment",
+        "comment": "3일체험 신청자 결제 여부",
+        "columnIds": [
+          "FJXyVGqZUoy8RoeWlfn1j",
+          "coNFPEZD3_rqTXSTI2vt5"
+        ],
+        "seqColumnIds": [
+          "XaJOov-Cew5SgkQp98yA0",
+          "FJXyVGqZUoy8RoeWlfn1j",
+          "coNFPEZD3_rqTXSTI2vt5"
+        ],
+        "ui": {
+          "x": 362.2437,
+          "y": 783.0596,
+          "zIndex": 49,
+          "widthName": 74,
+          "widthComment": 138,
+          "color": "#673AB7"
+        },
+        "meta": {
+          "updateAt": 1784512159435,
+          "createAt": 1784511380094
+        }
+      },
+      "-2VJfdAMn4mEzqeOqdVRk": {
+        "id": "-2VJfdAMn4mEzqeOqdVRk",
+        "name": "site_area",
+        "comment": "지점별 면적",
+        "columnIds": [
+          "wMVd2vGMROgXh3D0Zbo62",
+          "YIf2_8viGH-c9BBt5McbI"
+        ],
+        "seqColumnIds": [
+          "wMVd2vGMROgXh3D0Zbo62",
+          "YIf2_8viGH-c9BBt5McbI"
+        ],
+        "ui": {
+          "x": 1385.8926,
+          "y": 706.4806,
+          "zIndex": 54,
+          "widthName": 60,
+          "widthComment": 65,
+          "color": "#FFC107"
+        },
+        "meta": {
+          "updateAt": 1784511967589,
+          "createAt": 1784511397769
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "VQ5yiq0l6baeGjB7PtFtY": {
+        "id": "VQ5yiq0l6baeGjB7PtFtY",
+        "tableId": "m_dmEyAVLgH_1UoMhbqUH",
+        "name": "user_id",
+        "comment": "유저id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511330641,
+          "createAt": 1784511238336
+        }
+      },
+      "Murml0ntVt7L7w_Ak9phQ": {
+        "id": "Murml0ntVt7L7w_Ak9phQ",
+        "tableId": "m_dmEyAVLgH_1UoMhbqUH",
+        "name": "timestamp",
+        "comment": "3일체험 신청시각",
+        "dataType": "TIMESTAMP",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 96,
+          "widthDataType": 65,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511291528,
+          "createAt": 1784511242088
+        }
+      },
+      "T-xUk_NaCnyQliufMKPqY": {
+        "id": "T-xUk_NaCnyQliufMKPqY",
+        "tableId": "3gkVatGEbjwK87oG-5aRM",
+        "name": "user_id",
+        "comment": "유저id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511779745,
+          "createAt": 1784511415571
+        }
+      },
+      "J0afk8k9oQ1JmdmIjlb_K": {
+        "id": "J0afk8k9oQ1JmdmIjlb_K",
+        "tableId": "3gkVatGEbjwK87oG-5aRM",
+        "name": "site_id",
+        "comment": "지점 id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511778282,
+          "createAt": 1784511438698
+        }
+      },
+      "zG5W4GZn0vf25pI4Cymok": {
+        "id": "zG5W4GZn0vf25pI4Cymok",
+        "tableId": "3gkVatGEbjwK87oG-5aRM",
+        "name": "timestamp",
+        "comment": "출입 로그 생성 시각",
+        "dataType": "TIMESTAMP",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 108,
+          "widthDataType": 65,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511481793,
+          "createAt": 1784511461693
+        }
+      },
+      "zmx2vfbvibMO0n-mAQqKh": {
+        "id": "zmx2vfbvibMO0n-mAQqKh",
+        "tableId": "3gkVatGEbjwK87oG-5aRM",
+        "name": "checkin",
+        "comment": "입실 : 1, 퇴실 : 2",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 87,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511496747,
+          "createAt": 1784511464633
+        }
+      },
+      "8K6kulp7qSEQiqzzA1eIQ": {
+        "id": "8K6kulp7qSEQiqzzA1eIQ",
+        "tableId": "jBb7HvKj3QXghtTOBcngv",
+        "name": "date",
+        "comment": "이용날짜( KST)",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 80,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511560653,
+          "createAt": 1784511547206
+        }
+      },
+      "_Th1cN_cR5Fsp-gJFhCXD": {
+        "id": "_Th1cN_cR5Fsp-gJFhCXD",
+        "tableId": "jBb7HvKj3QXghtTOBcngv",
+        "name": "user_id",
+        "comment": "유저 id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511768779,
+          "createAt": 1784511561645
+        }
+      },
+      "UaeKQBUFchFtw05uzGw2K": {
+        "id": "UaeKQBUFchFtw05uzGw2K",
+        "tableId": "jBb7HvKj3QXghtTOBcngv",
+        "name": "stay_time",
+        "comment": "재실시간",
+        "dataType": "TIME",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511593370,
+          "createAt": 1784511570802
+        }
+      },
+      "qMpo9yPzIfkiqnknwVIvy": {
+        "id": "qMpo9yPzIfkiqnknwVIvy",
+        "tableId": "jBb7HvKj3QXghtTOBcngv",
+        "name": "site_id",
+        "comment": "지점 id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511766540,
+          "createAt": 1784511593371
+        }
+      },
+      "vX_SGtxDC2-E2rAzBkKXV": {
+        "id": "vX_SGtxDC2-E2rAzBkKXV",
+        "tableId": "jBb7HvKj3QXghtTOBcngv",
+        "name": "stay_time_second",
+        "comment": "재실시간 초단위",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 94,
+          "widthComment": 89,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511626079,
+          "createAt": 1784511602914
+        }
+      },
+      "p0LIwXyVZMQd-CUB8Js0y": {
+        "id": "p0LIwXyVZMQd-CUB8Js0y",
+        "tableId": "jBb7HvKj3QXghtTOBcngv",
+        "name": "first_enter_time",
+        "comment": "해당일자 첫 입실 시각(KST)",
+        "dataType": "TIMESTAMP",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 83,
+          "widthComment": 147,
+          "widthDataType": 65,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511642260,
+          "createAt": 1784511626634
+        }
+      },
+      "GaL4DLAjbXjFXvmeuaN4u": {
+        "id": "GaL4DLAjbXjFXvmeuaN4u",
+        "tableId": "jBb7HvKj3QXghtTOBcngv",
+        "name": "last_leave_time",
+        "comment": "해당일자 마지막 퇴실 시각(KST)",
+        "dataType": "TIMESTAMP",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 81,
+          "widthComment": 171,
+          "widthDataType": 65,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511658976,
+          "createAt": 1784511642835
+        }
+      },
+      "XaJOov-Cew5SgkQp98yA0": {
+        "id": "XaJOov-Cew5SgkQp98yA0",
+        "tableId": "brKSrkYYasdCYG6LSKOk7",
+        "name": "user_id",
+        "comment": "유저 id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511775006,
+          "createAt": 1784511667635
+        }
+      },
+      "FJXyVGqZUoy8RoeWlfn1j": {
+        "id": "FJXyVGqZUoy8RoeWlfn1j",
+        "tableId": "brKSrkYYasdCYG6LSKOk7",
+        "name": "is_payment",
+        "comment": "결제 시 : 1, 미결제시 : 0 ",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 61,
+          "widthComment": 130,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511705625,
+          "createAt": 1784511679097
+        }
+      },
+      "wMVd2vGMROgXh3D0Zbo62": {
+        "id": "wMVd2vGMROgXh3D0Zbo62",
+        "tableId": "-2VJfdAMn4mEzqeOqdVRk",
+        "name": "site_id",
+        "comment": "지점 id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511747472,
+          "createAt": 1784511712464
+        }
+      },
+      "YIf2_8viGH-c9BBt5McbI": {
+        "id": "YIf2_8viGH-c9BBt5McbI",
+        "tableId": "-2VJfdAMn4mEzqeOqdVRk",
+        "name": "area",
+        "comment": "지점 면적",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511733690,
+          "createAt": 1784511724198
+        }
+      },
+      "coNFPEZD3_rqTXSTI2vt5": {
+        "id": "coNFPEZD3_rqTXSTI2vt5",
+        "tableId": "brKSrkYYasdCYG6LSKOk7",
+        "name": "user_id",
+        "comment": "유저id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511874745,
+          "createAt": 1784511874745
+        }
+      },
+      "o-EQqVFvia5PmyVA90oS7": {
+        "id": "o-EQqVFvia5PmyVA90oS7",
+        "tableId": "jBb7HvKj3QXghtTOBcngv",
+        "name": "user_id",
+        "comment": "유저id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511896897,
+          "createAt": 1784511896897
+        }
+      },
+      "O8yfBGdnN0Wyndl9EcIAB": {
+        "id": "O8yfBGdnN0Wyndl9EcIAB",
+        "tableId": "3gkVatGEbjwK87oG-5aRM",
+        "name": "user_id",
+        "comment": "유저id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511929789,
+          "createAt": 1784511929789
+        }
+      },
+      "Kcuvt_Rzg5z5uRcBaxSAn": {
+        "id": "Kcuvt_Rzg5z5uRcBaxSAn",
+        "tableId": "jBb7HvKj3QXghtTOBcngv",
+        "name": "site_id",
+        "comment": "지점 id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511938145,
+          "createAt": 1784511938145
+        }
+      },
+      "Wb1V-XwxySNoS-hsCbN0w": {
+        "id": "Wb1V-XwxySNoS-hsCbN0w",
+        "tableId": "3gkVatGEbjwK87oG-5aRM",
+        "name": "site_id",
+        "comment": "지점 id",
+        "dataType": "INTEGER",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1784511945454,
+          "createAt": 1784511945454
+        }
+      }
+    },
+    "relationshipEntities": {
+      "m8NejUz26H3alWP1n2ZLV": {
+        "id": "m8NejUz26H3alWP1n2ZLV",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "m_dmEyAVLgH_1UoMhbqUH",
+          "columnIds": [
+            "VQ5yiq0l6baeGjB7PtFtY"
+          ],
+          "x": 913.6796,
+          "y": 905.6659,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "brKSrkYYasdCYG6LSKOk7",
+          "columnIds": [
+            "coNFPEZD3_rqTXSTI2vt5"
+          ],
+          "x": 798.2437,
+          "y": 835.0596,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1784511874745,
+          "createAt": 1784511874745
+        }
+      },
+      "FxDpQoOlDXqnhOdXP8g-E": {
+        "id": "FxDpQoOlDXqnhOdXP8g-E",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "m_dmEyAVLgH_1UoMhbqUH",
+          "columnIds": [
+            "VQ5yiq0l6baeGjB7PtFtY"
+          ],
+          "x": 913.6796,
+          "y": 853.6659,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "jBb7HvKj3QXghtTOBcngv",
+          "columnIds": [
+            "o-EQqVFvia5PmyVA90oS7"
+          ],
+          "x": 874.3423,
+          "y": 604.6291,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1784511896897,
+          "createAt": 1784511896897
+        }
+      },
+      "3CH81eX4IPW_qD60ABJb2": {
+        "id": "3CH81eX4IPW_qD60ABJb2",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "m_dmEyAVLgH_1UoMhbqUH",
+          "columnIds": [
+            "VQ5yiq0l6baeGjB7PtFtY"
+          ],
+          "x": 1116.6796,
+          "y": 931.6659,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "3gkVatGEbjwK87oG-5aRM",
+          "columnIds": [
+            "O8yfBGdnN0Wyndl9EcIAB"
+          ],
+          "x": 1086.0626,
+          "y": 1032.368,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1784511929789,
+          "createAt": 1784511929789
+        }
+      },
+      "h0bnolqAcU_nTuN-8KD65": {
+        "id": "h0bnolqAcU_nTuN-8KD65",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "-2VJfdAMn4mEzqeOqdVRk",
+          "columnIds": [
+            "wMVd2vGMROgXh3D0Zbo62"
+          ],
+          "x": 1385.8926,
+          "y": 732.4806,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "jBb7HvKj3QXghtTOBcngv",
+          "columnIds": [
+            "Kcuvt_Rzg5z5uRcBaxSAn"
+          ],
+          "x": 874.3423,
+          "y": 504.6291,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1784511938145,
+          "createAt": 1784511938145
+        }
+      },
+      "ijn1qS3PtsRKH8QC5N4Es": {
+        "id": "ijn1qS3PtsRKH8QC5N4Es",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "-2VJfdAMn4mEzqeOqdVRk",
+          "columnIds": [
+            "wMVd2vGMROgXh3D0Zbo62"
+          ],
+          "x": 1385.8926,
+          "y": 784.4806,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "3gkVatGEbjwK87oG-5aRM",
+          "columnIds": [
+            "Wb1V-XwxySNoS-hsCbN0w"
+          ],
+          "x": 1295.0626,
+          "y": 1108.368,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1784511945454,
+          "createAt": 1784511945454
+        }
+      }
+    },
+    "indexEntities": {
+      "qKR6xV6TWB3y5j5Myd333": {
+        "id": "qKR6xV6TWB3y5j5Myd333",
+        "name": "",
+        "tableId": "3gkVatGEbjwK87oG-5aRM",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1784511512851,
+          "createAt": 1784511512851
+        }
+      },
+      "tfbpy2RzoBRipN-F6V9T4": {
+        "id": "tfbpy2RzoBRipN-F6V9T4",
+        "name": "",
+        "tableId": "3gkVatGEbjwK87oG-5aRM",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1784511514534,
+          "createAt": 1784511514534
+        }
+      }
+    },
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}
