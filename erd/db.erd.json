@@ -4,9 +4,9 @@
   "settings": {
     "width": 2000,
     "height": 2000,
-    "scrollTop": -152.4444,
-    "scrollLeft": -445,
-    "zoomLevel": 0.79,
+    "scrollTop": -508.4272,
+    "scrollLeft": -479.7887,
+    "zoomLevel": 0.73,
     "show": 431,
     "database": 4,
     "databaseName": "",
@@ -49,25 +49,6 @@
   },
   "collections": {
     "tableEntities": {
-      "X0Vknb2_sGDlL3dKxW_Po": {
-        "id": "X0Vknb2_sGDlL3dKxW_Po",
-        "name": "",
-        "comment": "",
-        "columnIds": [],
-        "seqColumnIds": [],
-        "ui": {
-          "x": 722.9988,
-          "y": 795.6659,
-          "zIndex": 2,
-          "widthName": 60,
-          "widthComment": 60,
-          "color": ""
-        },
-        "meta": {
-          "updateAt": 1784511211101,
-          "createAt": 1784511199934
-        }
-      },
       "m_dmEyAVLgH_1UoMhbqUH": {
         "id": "m_dmEyAVLgH_1UoMhbqUH",
         "name": "trial_register",
@@ -796,32 +777,7 @@
         }
       }
     },
-    "indexEntities": {
-      "qKR6xV6TWB3y5j5Myd333": {
-        "id": "qKR6xV6TWB3y5j5Myd333",
-        "name": "",
-        "tableId": "3gkVatGEbjwK87oG-5aRM",
-        "indexColumnIds": [],
-        "seqIndexColumnIds": [],
-        "unique": false,
-        "meta": {
-          "updateAt": 1784511512851,
-          "createAt": 1784511512851
-        }
-      },
-      "tfbpy2RzoBRipN-F6V9T4": {
-        "id": "tfbpy2RzoBRipN-F6V9T4",
-        "name": "",
-        "tableId": "3gkVatGEbjwK87oG-5aRM",
-        "indexColumnIds": [],
-        "seqIndexColumnIds": [],
-        "unique": false,
-        "meta": {
-          "updateAt": 1784511514534,
-          "createAt": 1784511514534
-        }
-      }
-    },
+    "indexEntities": {},
     "indexColumnEntities": {},
     "memoEntities": {}
   }
